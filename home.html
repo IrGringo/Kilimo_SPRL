@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kilimo Consulting - Expertise en Agrobusiness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js"></script>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Header -->
+    <header class="fixed w-full bg-gray-100 shadow-md z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="flex items-center justify-center w-12 h-12 mr-3">
+                    <img src="images/logo.png" alt="logo image" class="w-full h-full object-contain">
+                </div>
+                <span class="text-xl font-bold text-kilimoGreen">Kilimo <span class="text-kilimoGold">Consulting</span></span>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8 font-bold">
+                <a href="#accueil" class="nav-link">Accueil</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#realisations" class="nav-link">Réalisations</a>
+                <a href="#apropos" class="nav-link">À propos</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <button class="md:hidden text-kilimoGreen">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="fixed inset-0 bg-white z-40 flex flex-col items-center justify-center hidden" id="mobileMenu">
+        <button class="absolute top-4 right-4 text-kilimoGreen">
+            <i class="fas fa-times text-2xl"></i>
+        </button>
+        <nav class="flex flex-col space-y-6 text-center font-bold">
+            <a href="#accueil" class="text-xl font-medium nav-link">Accueil</a>
+            <a href="#services" class="text-xl font-medium nav-link">Services</a>
+            <a href="#realisations" class="text-xl font-medium nav-link">Réalisations</a>
+            <a href="#apropos" class="text-xl font-medium nav-link">À propos</a>
+            <a href="#contact" class="text-xl font-medium nav-link">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero-bg min-h-screen flex items-center justify-center text-white pt-20">
+        <div class="container mx-auto px-4 py-20 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Transformer l'Agrobusiness en Afrique</h1>
+            <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto">Expertise, innovation et accompagnement sur mesure pour le développement agricole et agro-industriel</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#services" class="bg-kilimoGreen hover:bg-green-600 text-white px-8 py-3 rounded-full font-medium transition duration-300">Nos services</a>
+                <a href="#contact" class="bg-kilimoGold hover:bg-yellow-700 text-white px-8 py-3 rounded-full font-medium transition duration-300">Contactez-nous</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Nos Services</h2>
+                <div class="w-20 h-1 bg-kilimoGreen mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">Nous offrons une gamme complète de services pour accompagner votre organisation dans le développement </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-kilimoGreen bg-opacity-20 rounded-full flex items-center justify-center text-kilimoGreen mb-6">
+                        <i class="fas fa-project-diagram text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Conception et Elaboration de projets</a></h3>
+                    <p class="text-gray-600 mb-4">Transformez vos idées en projets financés et réalisables avec une méthodologie éprouvée !</p>
+                    <ul class="space-y-2 text-kilimoGreen">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span>Études de faisabilité</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span>Plans stratégiques</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span class="mb-10">Modèles économiques</span>
+                        </li>
+                    </ul>
+                    <a href="services.html#projets" class="bg-kilimoGreen hover:bg-green-600 text-white px-8 py-3 rounded-full font-medium transition duration-300">En savoir plus</a>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-kilimoGold bg-opacity-20 rounded-full flex items-center justify-center text-kilimoGold mb-6">
+                        <i class="fas fa-file-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Rédaction de plans d'affaires</h3>
+                    <p class="text-gray-600 mb-4">Plans d'affaires complets et convaincants pour sécuriser des financements et guider votre croissance.</p>
+                    <ul class="space-y-2 text-kilimoGold">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span>Analyse de marché</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span>Projections financières</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span class="mb-10">Stratégies marketing</span>
+                        </li>
+                    </ul>
+                    <a href="services.html#plan_affaires" class="bg-kilimoGold hover:bg-yellow-700 text-white px-8 py-3 rounded-full font-medium transition duration-300">En savoir plus</a>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-kilimoGreen bg-opacity-20 rounded-full flex items-center justify-center text-kilimoGreen mb-6">
+                        <i class="fas fa-chalkboard-teacher text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Conception de tableaux de bord de pilotage pour les PME</h3>
+                    <p class="text-gray-600 mb-4">Pilotez votre entreprise avec précision et prenez des décisions éclairées en un clin d'œil !</p>
+                    <ul class="space-y-2 text-kilimoGreen">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span>Visualisation claire</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span>Décisions rapides</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span class="mb-10">Gain de temps</span>
+                        </li>
+                    </ul>
+                    <a href="services.html#tableaux_bord" class="bg-kilimoGreen hover:bg-yellow-700 text-white px-8 py-3 rounded-full font-medium transition duration-300">En savoir plus</a>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-kilimoGold bg-opacity-20 rounded-full flex items-center justify-center text-kilimoGold mb-6">
+                        <i class="fa-solid fa-wheat-awn text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Entrepreneuriat agricole</h3>
+                    <p class="text-gray-600 mb-4">L'agriculture est une opportunité pour les entrepreneurs ambitieux.</p>
+                    <ul class="space-y-2 text-kilimoGold">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span>Expertise agricole</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span>Formation pratique</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span class="mb-10">Autonomie dans la mise en oeuvre</span>
+                        </li>
+                    </ul>
+                    <a href="services.html#entrepreneuriat" class="bg-kilimoGold hover:bg-yellow-700 text-white px-8 py-3 rounded-full font-medium transition duration-300">En savoir plus</a>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-kilimoGreen bg-opacity-20 rounded-full flex items-center justify-center text-kilimoGreen mb-6">
+                        <i class="fas fa-chart-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Accompagnement Stratégique</h3>
+                    <p class="text-gray-600 mb-4">Conseil en gestion et stratégie pour maximiser la performance de votre organisation agricole.</p>
+                    <ul class="space-y-2 text-kilimoGreen">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span>Diagnostics organisationnels</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span>Plans de restructuration</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span class="mb-10">Optimisation des processus</span>
+                        </li>
+                    </ul>
+                    <a href="services.html#accompagnement" class="bg-kilimoGreen hover:bg-yellow-700 text-white px-8 py-3 rounded-full font-medium transition duration-300">En savoir plus</a>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-kilimoGold bg-opacity-20 rounded-full flex items-center justify-center text-kilimoGold mb-6">
+                        <i class="fas fa-mobile-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Solutions Digitales</h3>
+                    <p class="text-gray-600 mb-4">Applications web et mobiles sur mesure pour moderniser et optimiser vos activités agricoles.</p>
+                    <ul class="space-y-2 text-kilimoGold">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span>Gestion de production</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span>Suivi des cultures</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-2"></i>
+                            <span class="mb-10">Marchés en ligne</span>
+                        </li>
+                    </ul>
+                    <a href="services.html#applications" class="bg-kilimoGold hover:bg-yellow-700 text-white px-8 py-3 rounded-full font-medium transition duration-300">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Réalisations Section -->
+    <section id="realisations" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Nos Réalisations</h2>
+                <div class="w-20 h-1 bg-kilimoGreen mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">Découvrez quelques-uns de nos projets récents et l'impact que nous avons créé</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Projet 1 -->
+                <div class="project-card rounded-md shadow-md overflow-hidden">
+                    <img class="w-full h-60 object-cover" src="images/act_1.jpg" alt="activity image">   
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Projet de Culture de riz</h3>
+                        <p class="text-gray-600 mb-4">Organisation et Application des produits phytosanitaires pour la lutte contre les maladies cryptogamiques.</p>
+                    </div>
+                </div>
+                
+                <!-- Projet 2 -->
+                <div class="project-card rounded-md shadow-md overflow-hidden">
+                    <img class="w-full h-60 object-cover" src="images/act_2.jpg" alt="activity image">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Projet de Culture de Champignons</h3>
+                        <p class="text-gray-600 mb-4">Mise en oeuvre d'un projet de Culture et Commercialisation de Champignons comestibles du genre pleurotes.</p>
+                    </div>
+                </div>
+                
+                <!-- Projet 3 -->
+                <div class="project-card rounded-md shadow-md overflow-hidden">
+                    <img class="w-full h-60 object-cover" src="images/act_3.jpg" alt="activity image">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Formation pratique</h3>
+                        <p class="text-gray-600 mb-4">Visite de terrain pour la formation pratique et le renforcement des capacités en faveur des jeunes entrepreneurs.</p>
+                    </div>
+                </div>
+
+                <!-- Projet 4 -->
+                <div class="project-card rounded-md shadow-md overflow-hidden">
+                    <img class="w-full h-60 object-cover" src="images/form_1.jpg" alt="activity image">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Plan stratégique</h3>
+                        <p class="text-gray-600 mb-4">Élaboration d'un plan stratégique quinquennal pour la COMIBU(Communauté Islamique du Burundi)..</p>
+                    </div>
+                </div>
+
+                <!-- Projet 5 -->
+                <div class="project-card rounded-md shadow-md overflow-hidden">
+                    <img class="w-full h-60 object-cover" src="images/form_2.jpg" alt="activity image">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Atelier de formation</h3>
+                        <p class="text-gray-600 mb-4">Formation en entrepreneuriat et renforcement des capacités techniques et organisationnelles des coopératives.</p>
+                    </div>
+                </div>
+
+                <!-- Projet 6 -->
+                <div class="project-card rounded-md shadow-md overflow-hidden">
+                    <img class="w-full h-60 object-cover" src="images/form_1.jpg" alt="activity image">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Conception et Elaboration de Projets</h3>
+                        <p class="text-gray-600 mb-4">Activité de cadrage et planification d'un projet de développement pour le compte d'une organisation de femmes </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#contact" class="inline-flex items-center px-6 py-3 border border-kilimoGreen text-kilimoGreen rounded-full hover:bg-kilimoGreen hover:text-white transition duration-300">
+                    <span>Besoin d'en savoir plus?</span>
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- À propos Section -->
+    <section id="apropos" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Kilimo Consulting</h2>
+                    <div class="w-20 h-1 bg-kilimoGreen mb-6"></div>
+                    <p class="text-gray-600 mb-6">Fondée en 2023, Kilimo Consulting est une société de conseil spécialisée dans l'agrobusiness et l'accompagnement des organisations et des particuliers.</p>
+                    <p class="text-gray-600 mb-8">Notre mission est de contribuer à la transformation durable du secteur agricole africain par l'innovation, l'expertise technique et le renforcement des capacités organisationnelles.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="w-8 h-8 rounded-full bg-kilimoGreen bg-opacity-20 flex items-center justify-center text-kilimoGreen">
+                                    <i class="fas fa-bullseye"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="font-bold text-gray-800">Notre Vision</h3>
+                                <p class="text-gray-600">Une agriculture africaine productive, durable et compétitive au service du développement économique.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="w-8 h-8 rounded-full bg-kilimoGold bg-opacity-20 flex items-center justify-center text-kilimoGold">
+                                    <i class="fas fa-hand-holding-heart"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="font-bold text-gray-800">Nos Valeurs</h3>
+                                <p class="text-gray-600">Excellence, Innovation, Intégrité, Impact et Partenariat.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <h3 class="text-2xl font-bold mb-6 text-kilimoGreen">Pourquoi nous choisir ?</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex">
+                                <div class="flex-shrink-0">
+                                    <div class="w-12 h-12 rounded-full bg-kilimoGreen bg-opacity-10 flex items-center justify-center text-kilimoGreen text-xl">
+                                        <i class="fas fa-chart-pie"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-bold text-lg">Expertise sectorielle</h4>
+                                    <p class="text-gray-600">Une connaissance approfondie des enjeux spécifiques à l'agriculture africaine.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="flex-shrink-0">
+                                    <div class="w-12 h-12 rounded-full bg-kilimoGold bg-opacity-10 flex items-center justify-center text-kilimoGold text-xl">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-bold text-lg">Approche participative</h4>
+                                    <p class="text-gray-600">Nous impliquons systématiquement toutes les parties prenantes dans nos processus.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="flex-shrink-0">
+                                    <div class="w-12 h-12 rounded-full bg-kilimoGreen bg-opacity-10 flex items-center justify-center text-kilimoGreen text-xl">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-bold text-lg">Solutions innovantes</h4>
+                                    <p class="text-gray-600">Nous combinons savoir-faire traditionnel et technologies modernes pour des solutions adaptées.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Contactez-nous</h2>
+                <div class="w-20 h-1 bg-kilimoGreen mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">Prêt à transformer votre projet agricole ? Discutons de vos besoins et voyons comment nous pouvons vous aider.</p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2">
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-gray-700 font-medium mb-2">Nom complet</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-kilimoGreen focus:border-kilimoGreen outline-none transition duration-300" placeholder="Votre nom">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-kilimoGreen focus:border-kilimoGreen outline-none transition duration-300" placeholder="votre@email.com">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="subject" class="block text-gray-700 font-medium mb-2">Sujet</label>
+                            <input type="text" id="subject" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-kilimoGreen focus:border-kilimoGreen outline-none transition duration-300" placeholder="Objet de votre message">
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-kilimoGreen focus:border-kilimoGreen outline-none transition duration-300" placeholder="Décrivez votre projet ou demande"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-kilimoGreen hover:bg-green-600 text-white px-6 py-3 rounded-lg font-medium transition duration-300">Envoyer le message</button>
+                    </form>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="bg-gray-50 p-8 rounded-lg h-full">
+                        <h3 class="text-2xl font-bold mb-6 text-kilimoGreen">Nos coordonnées</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 mt-1">
+                                    <div class="w-10 h-10 rounded-full bg-kilimoGreen bg-opacity-20 flex items-center justify-center text-kilimoGreen">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-bold text-gray-800">Adresse</h4>
+                                    <p class="text-gray-600">Avenue de l'OUA, Immeuble TOKYO Business Center, Bujumbura, Burundi</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 mt-1">
+                                    <div class="w-10 h-10 rounded-full bg-kilimoGold bg-opacity-20 flex items-center justify-center text-kilimoGold">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-bold text-gray-800">Email</h4>
+                                    <p class="text-gray-600">contact.kilimo@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 mt-1">
+                                    <div class="w-10 h-10 rounded-full bg-kilimoGreen bg-opacity-20 flex items-center justify-center text-kilimoGreen">
+                                        <i class="fas fa-phone-alt"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-bold text-gray-800">Téléphone</h4>
+                                    <p class="text-gray-600">(+257) 62 478 608 / 61 06 44 06</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 mt-1">
+                                    <div class="w-10 h-10 rounded-full bg-kilimoGold bg-opacity-20 flex items-center justify-center text-kilimoGold">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-bold text-gray-800">Heures d'ouverture</h4>
+                                    <p class="text-gray-600">Lundi - Vendredi: 8h00 - 17h00</p>
+                                    <p class="text-gray-600">Samedi: 10h00 - 15h00</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h4 class="font-bold text-gray-800 mb-4">Suivez-nous</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 rounded-full bg-kilimoGreen bg-opacity-20 flex items-center justify-center text-kilimoGreen hover:bg-kilimoGreen hover:text-white transition duration-300">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-kilimoGreen bg-opacity-20 flex items-center justify-center text-kilimoGreen hover:bg-kilimoGreen hover:text-white transition duration-300">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-kilimoGreen bg-opacity-20 flex items-center justify-center text-kilimoGreen hover:bg-kilimoGreen hover:text-white transition duration-300">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-r from-kilimoGold to-kilimoGreen text-white font-bold text-xl mr-2">
+                            KC
+                        </div>
+                        <span class="text-xl font-bold">Kilimo <span class="text-kilimoGreen">Consulting</span></span>
+                    </div>
+                    <p class="max-w-xs text-gray-400">Experts en agrobusiness et accompagnement des organisations pour des projets agricoles innovants et durables.</p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Services</h4>
+                        <ul class="space-y-2">
+                            <li><a href="services.html#projets" class="text-gray-400 hover:text-kilimoGreen transition duration-300">Conception de projets</a></li>
+                            <li><a href="services.html#plan_affaires" class="text-gray-400 hover:text-kilimoGreen transition duration-300">Plans d'affaires</a></li>
+                            <li><a href="services.html#tableaux_bord" class="text-gray-400 hover:text-kilimoGreen transition duration-300">Tableaux de bords</a></li>
+                            <li><a href="services.html#" class="text-gray-400 hover:text-kilimoGreen transition duration-300">Entrepreneuriat</a></li>
+                            <li><a href="services.html#entrepreneuriat" class="text-gray-400 hover:text-kilimoGreen transition duration-300">Formation & Accompagnement</a></li>
+                            <li><a href="services.html#appications" class="text-gray-400 hover:text-kilimoGreen transition duration-300">Solutions digitales</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Navigation</h4>
+                        <ul class="space-y-2">
+                            <li><a href="home.html" class="text-gray-400 hover:text-kilimoGreen transition duration-300">Accueil</a></li>
+                            <li><a href="#services" class="text-gray-400 hover:text-kilimoGreen transition duration-300">Services</a></li>
+                            <li><a href="#realisations" class="text-gray-400 hover:text-kilimoGreen transition duration-300">Réalisations</a></li>
+                            <li><a href="#contact" class="text-gray-400 hover:text-kilimoGreen transition duration-300">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-kilimoGold mt-1 mr-2"></i>
+                                <span class="text-gray-400">Avenue de l'OUA, Bujumbura</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-phone-alt text-kilimoGreen mt-1 mr-2"></i>
+                                <span class="text-gray-400">(+257) 62478608 / 61064406</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-envelope text-kilimoGold mt-1 mr-2"></i>
+                                <span class="text-gray-400">contact.kilimo@gmail.com</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0"> &copy; <span id="current-year"></span> Kilimo Consulting. Tous droits réservés.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300 text-sm">Mentions légales</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300 text-sm">Politique de confidentialité</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300 text-sm">Conditions d'utilisation</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
+    <script src="site.js"></script>
+</body>
+</html>
